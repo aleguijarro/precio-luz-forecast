@@ -64,6 +64,22 @@ python -m http.server -d site 8000
 pytest
 ```
 
+## Ejecutarlo con Docker
+
+La imagen (`python:3.12-slim`, usuario sin privilegios, health check) empaqueta el código, los datos y la web:
+
+```bash
+docker build -t luzcast .
+docker run --rm -p 8000:8000 luzcast            # genera la previsión y sirve la web en http://localhost:8000
+docker run --rm luzcast forecast                # solo el pipeline (como un job programado)
+docker run --rm luzcast forecast --offline      # sin descargar, con el CSV incluido en la imagen
+docker run --rm luzcast test                    # tests dentro del contenedor
+```
+
+Si la descarga falla, el modo `serve` sigue sirviendo la última previsión disponible. En CI (`ci.yml`) se construye la imagen y se comprueba que los tests, el pipeline y el health check pasan dentro del contenedor.
+
+En Kubernetes encajaría como un **CronJob** (`forecast`, dos veces al día) que escribe la previsión en almacenamiento compartido (p. ej. S3) y un **Deployment** con varias réplicas que sirve la web, con el health check como *readiness/liveness probe*.
+
 ## Próximos pasos
 
 - Añadir previsiones de demanda, eólica y solar (API de ESIOS, requiere token gratuito), que son los principales motores del precio.
