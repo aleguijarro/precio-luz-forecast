@@ -17,3 +17,25 @@ jobs:
       - run: pip install -r requirements.txt pytest ruff
       - run: ruff check luzcast tests
       - run: pytest -q
+
+  docker:
+    needs: test
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Build image
+        run: docker build -t luzcast:ci .
+      - name: Tests inside the container
+        run: docker run --rm luzcast:ci test
+      - name: Pipeline inside the container (offline, data baked into the image)
+        run: docker run --rm luzcast:ci forecast --offline
+      - name: Site answers and health check passes
+        run: |
+          docker run -d --name luz -p 8000:8000 luzcast:ci serve --offline
+          for i in $(seq 1 40); do
+            [ "$(docker inspect -f '{{.State.Health.Status}}' luz)" = healthy ] && break
+            sleep 5
+          done
+          docker inspect -f '{{.State.Health.Status}}' luz | grep -q healthy
+          curl -fsS http://localhost:8000/data/forecast.json > /dev/null
+          docker rm -f luz
