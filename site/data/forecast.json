@@ -1,512 +1,340 @@
 {
- "generated_at": "2026-12-16T18:12+01:00",
- "today": "2026-12-16",
- "last_official_day": "2026-12-16",
+ "generated_at": "2026-12-17T02:26+01:00",
+ "today": "2026-12-17",
+ "last_official_day": "2026-12-17",
  "unit": "€/kWh",
  "days": [
   {
-   "date": "2026-12-16",
+   "date": "2026-12-17",
    "label": "Hoy",
-   "pretty_date": "miércoles 16 de diciembre",
+   "pretty_date": "jueves 17 de diciembre",
    "is_offday": false,
    "source": "official",
    "horizon_days": null,
    "hours": [
     {
      "hour": 0,
-     "price": 0.2031,
-     "low": 0.2031,
-     "high": 0.2031
+     "price": 0.2218,
+     "low": 0.2218,
+     "high": 0.2218
     },
     {
      "hour": 1,
-     "price": 0.1871,
-     "low": 0.1871,
-     "high": 0.1871
+     "price": 0.2011,
+     "low": 0.2011,
+     "high": 0.2011
     },
     {
      "hour": 2,
-     "price": 0.1733,
-     "low": 0.1733,
-     "high": 0.1733
+     "price": 0.1785,
+     "low": 0.1785,
+     "high": 0.1785
     },
     {
      "hour": 3,
-     "price": 0.1674,
-     "low": 0.1674,
-     "high": 0.1674
+     "price": 0.1768,
+     "low": 0.1768,
+     "high": 0.1768
     },
     {
      "hour": 4,
-     "price": 0.1641,
-     "low": 0.1641,
-     "high": 0.1641
+     "price": 0.1766,
+     "low": 0.1766,
+     "high": 0.1766
     },
     {
      "hour": 5,
-     "price": 0.1676,
-     "low": 0.1676,
-     "high": 0.1676
+     "price": 0.1763,
+     "low": 0.1763,
+     "high": 0.1763
     },
     {
      "hour": 6,
-     "price": 0.1936,
-     "low": 0.1936,
-     "high": 0.1936
+     "price": 0.1985,
+     "low": 0.1985,
+     "high": 0.1985
     },
     {
      "hour": 7,
-     "price": 0.2375,
-     "low": 0.2375,
-     "high": 0.2375
+     "price": 0.2529,
+     "low": 0.2529,
+     "high": 0.2529
     },
     {
      "hour": 8,
-     "price": 0.2702,
-     "low": 0.2702,
-     "high": 0.2702
+     "price": 0.2815,
+     "low": 0.2815,
+     "high": 0.2815
     },
     {
      "hour": 9,
-     "price": 0.2433,
-     "low": 0.2433,
-     "high": 0.2433
+     "price": 0.2573,
+     "low": 0.2573,
+     "high": 0.2573
     },
     {
      "hour": 10,
-     "price": 0.2847,
-     "low": 0.2847,
-     "high": 0.2847
+     "price": 0.3121,
+     "low": 0.3121,
+     "high": 0.3121
     },
     {
      "hour": 11,
-     "price": 0.256,
-     "low": 0.256,
-     "high": 0.256
+     "price": 0.2897,
+     "low": 0.2897,
+     "high": 0.2897
     },
     {
      "hour": 12,
-     "price": 0.2488,
-     "low": 0.2488,
-     "high": 0.2488
+     "price": 0.2757,
+     "low": 0.2757,
+     "high": 0.2757
     },
     {
      "hour": 13,
-     "price": 0.2586,
-     "low": 0.2586,
-     "high": 0.2586
+     "price": 0.2698,
+     "low": 0.2698,
+     "high": 0.2698
     },
     {
      "hour": 14,
-     "price": 0.1941,
-     "low": 0.1941,
-     "high": 0.1941
+     "price": 0.1984,
+     "low": 0.1984,
+     "high": 0.1984
     },
     {
      "hour": 15,
-     "price": 0.211,
-     "low": 0.211,
-     "high": 0.211
+     "price": 0.2001,
+     "low": 0.2001,
+     "high": 0.2001
     },
     {
      "hour": 16,
-     "price": 0.2409,
-     "low": 0.2409,
-     "high": 0.2409
+     "price": 0.2169,
+     "low": 0.2169,
+     "high": 0.2169
     },
     {
      "hour": 17,
-     "price": 0.2686,
-     "low": 0.2686,
-     "high": 0.2686
+     "price": 0.2483,
+     "low": 0.2483,
+     "high": 0.2483
     },
     {
      "hour": 18,
-     "price": 0.3387,
-     "low": 0.3387,
-     "high": 0.3387
+     "price": 0.3287,
+     "low": 0.3287,
+     "high": 0.3287
     },
     {
      "hour": 19,
-     "price": 0.3394,
-     "low": 0.3394,
-     "high": 0.3394
+     "price": 0.3178,
+     "low": 0.3178,
+     "high": 0.3178
     },
     {
      "hour": 20,
-     "price": 0.342,
-     "low": 0.342,
-     "high": 0.342
+     "price": 0.3224,
+     "low": 0.3224,
+     "high": 0.3224
     },
     {
      "hour": 21,
-     "price": 0.3378,
-     "low": 0.3378,
-     "high": 0.3378
+     "price": 0.3085,
+     "low": 0.3085,
+     "high": 0.3085
     },
     {
      "hour": 22,
-     "price": 0.2578,
-     "low": 0.2578,
-     "high": 0.2578
+     "price": 0.2088,
+     "low": 0.2088,
+     "high": 0.2088
     },
     {
      "hour": 23,
-     "price": 0.2233,
-     "low": 0.2233,
-     "high": 0.2233
+     "price": 0.1862,
+     "low": 0.1862,
+     "high": 0.1862
     }
    ],
    "summary": {
-    "mean": 0.242,
-    "min": 0.1641,
-    "min_hour": 4,
-    "max": 0.342,
-    "max_hour": 20,
+    "mean": 0.2419,
+    "min": 0.1763,
+    "min_hour": 5,
+    "max": 0.3287,
+    "max_hour": 18,
     "cheapest_hours": [
-     1,
      2,
      3,
      4,
      5,
-     6
+     14,
+     23
     ],
     "best_window_start": 3,
     "best_window_end": 6,
-    "best_window_mean": 0.1664
+    "best_window_mean": 0.1766
    }
   },
   {
-   "date": "2026-12-17",
+   "date": "2026-12-18",
    "label": "Mañana",
-   "pretty_date": "jueves 17 de diciembre",
+   "pretty_date": "viernes 18 de diciembre",
    "is_offday": false,
    "source": "forecast",
    "horizon_days": 1,
    "hours": [
     {
      "hour": 0,
-     "price": 0.2006,
-     "low": 0.1752,
-     "high": 0.2268
-    },
-    {
-     "hour": 1,
-     "price": 0.1842,
-     "low": 0.1622,
-     "high": 0.2116
-    },
-    {
-     "hour": 2,
-     "price": 0.1757,
-     "low": 0.1621,
-     "high": 0.2068
-    },
-    {
-     "hour": 3,
-     "price": 0.1687,
-     "low": 0.1553,
-     "high": 0.201
-    },
-    {
-     "hour": 4,
-     "price": 0.1725,
-     "low": 0.1548,
-     "high": 0.2009
-    },
-    {
-     "hour": 5,
-     "price": 0.1692,
-     "low": 0.155,
-     "high": 0.2021
-    },
-    {
-     "hour": 6,
-     "price": 0.1988,
-     "low": 0.1779,
-     "high": 0.2277
-    },
-    {
-     "hour": 7,
-     "price": 0.2409,
-     "low": 0.2182,
-     "high": 0.2548
-    },
-    {
-     "hour": 8,
-     "price": 0.2693,
-     "low": 0.2518,
-     "high": 0.283
-    },
-    {
-     "hour": 9,
-     "price": 0.2448,
-     "low": 0.2268,
-     "high": 0.2601
-    },
-    {
-     "hour": 10,
-     "price": 0.2776,
-     "low": 0.2461,
-     "high": 0.2924
-    },
-    {
-     "hour": 11,
-     "price": 0.2519,
-     "low": 0.2271,
-     "high": 0.271
-    },
-    {
-     "hour": 12,
-     "price": 0.2477,
-     "low": 0.2319,
-     "high": 0.2715
-    },
-    {
-     "hour": 13,
-     "price": 0.255,
-     "low": 0.2349,
-     "high": 0.2713
-    },
-    {
-     "hour": 14,
-     "price": 0.1861,
-     "low": 0.174,
-     "high": 0.2134
-    },
-    {
-     "hour": 15,
-     "price": 0.1948,
-     "low": 0.184,
-     "high": 0.2235
-    },
-    {
-     "hour": 16,
-     "price": 0.234,
-     "low": 0.2261,
-     "high": 0.2484
-    },
-    {
-     "hour": 17,
-     "price": 0.2604,
-     "low": 0.2446,
-     "high": 0.2701
-    },
-    {
-     "hour": 18,
-     "price": 0.3335,
-     "low": 0.2891,
-     "high": 0.3537
-    },
-    {
-     "hour": 19,
-     "price": 0.334,
-     "low": 0.3023,
-     "high": 0.3561
-    },
-    {
-     "hour": 20,
-     "price": 0.3353,
-     "low": 0.3061,
-     "high": 0.3584
-    },
-    {
-     "hour": 21,
-     "price": 0.3274,
-     "low": 0.3021,
-     "high": 0.353
-    },
-    {
-     "hour": 22,
-     "price": 0.2591,
-     "low": 0.2365,
-     "high": 0.268
-    },
-    {
-     "hour": 23,
-     "price": 0.2328,
-     "low": 0.2057,
-     "high": 0.257
-    }
-   ],
-   "summary": {
-    "mean": 0.2398,
-    "min": 0.1687,
-    "min_hour": 3,
-    "max": 0.3353,
-    "max_hour": 20,
-    "cheapest_hours": [
-     1,
-     2,
-     3,
-     4,
-     5,
-     14
-    ],
-    "best_window_start": 3,
-    "best_window_end": 6,
-    "best_window_mean": 0.1701
-   }
-  },
-  {
-   "date": "2026-12-18",
-   "label": "Pasado mañana",
-   "pretty_date": "viernes 18 de diciembre",
-   "is_offday": false,
-   "source": "forecast",
-   "horizon_days": 2,
-   "hours": [
-    {
-     "hour": 0,
-     "price": 0.2058,
-     "low": 0.1757,
-     "high": 0.2539
+     "price": 0.2194,
+     "low": 0.1975,
+     "high": 0.2401
     },
     {
      "hour": 1,
      "price": 0.1935,
-     "low": 0.1583,
-     "high": 0.2431
+     "low": 0.1798,
+     "high": 0.2246
     },
     {
      "hour": 2,
-     "price": 0.1716,
-     "low": 0.1451,
-     "high": 0.229
+     "price": 0.1763,
+     "low": 0.1684,
+     "high": 0.1989
     },
     {
      "hour": 3,
-     "price": 0.1671,
-     "low": 0.1343,
-     "high": 0.2271
+     "price": 0.1735,
+     "low": 0.1671,
+     "high": 0.1964
     },
     {
      "hour": 4,
-     "price": 0.166,
-     "low": 0.1311,
-     "high": 0.2217
+     "price": 0.1701,
+     "low": 0.1611,
+     "high": 0.1956
     },
     {
      "hour": 5,
-     "price": 0.1666,
-     "low": 0.1325,
-     "high": 0.2266
+     "price": 0.1744,
+     "low": 0.1627,
+     "high": 0.1969
     },
     {
      "hour": 6,
-     "price": 0.1972,
-     "low": 0.1561,
-     "high": 0.2418
+     "price": 0.1962,
+     "low": 0.1881,
+     "high": 0.2223
     },
     {
      "hour": 7,
-     "price": 0.2326,
-     "low": 0.206,
-     "high": 0.2677
+     "price": 0.2443,
+     "low": 0.227,
+     "high": 0.2634
     },
     {
      "hour": 8,
-     "price": 0.2546,
-     "low": 0.2175,
-     "high": 0.2988
+     "price": 0.2649,
+     "low": 0.2508,
+     "high": 0.2932
     },
     {
      "hour": 9,
-     "price": 0.2427,
-     "low": 0.2144,
-     "high": 0.275
+     "price": 0.249,
+     "low": 0.2318,
+     "high": 0.2756
     },
     {
      "hour": 10,
-     "price": 0.2651,
-     "low": 0.233,
-     "high": 0.3055
+     "price": 0.2993,
+     "low": 0.2698,
+     "high": 0.308
     },
     {
      "hour": 11,
-     "price": 0.2432,
-     "low": 0.2207,
-     "high": 0.2881
+     "price": 0.2775,
+     "low": 0.2539,
+     "high": 0.2934
     },
     {
      "hour": 12,
-     "price": 0.2425,
-     "low": 0.2186,
-     "high": 0.2798
+     "price": 0.2668,
+     "low": 0.2486,
+     "high": 0.2887
     },
     {
      "hour": 13,
-     "price": 0.2427,
-     "low": 0.2151,
-     "high": 0.2769
+     "price": 0.2586,
+     "low": 0.2458,
+     "high": 0.2842
     },
     {
      "hour": 14,
-     "price": 0.1781,
-     "low": 0.1404,
-     "high": 0.224
+     "price": 0.189,
+     "low": 0.171,
+     "high": 0.2058
     },
     {
      "hour": 15,
-     "price": 0.1871,
-     "low": 0.1472,
-     "high": 0.2373
+     "price": 0.1907,
+     "low": 0.1744,
+     "high": 0.2102
     },
     {
      "hour": 16,
-     "price": 0.2268,
-     "low": 0.2081,
-     "high": 0.2699
+     "price": 0.2174,
+     "low": 0.2094,
+     "high": 0.245
     },
     {
      "hour": 17,
-     "price": 0.2454,
-     "low": 0.2173,
-     "high": 0.2873
+     "price": 0.2407,
+     "low": 0.2278,
+     "high": 0.2642
     },
     {
      "hour": 18,
-     "price": 0.3309,
-     "low": 0.2718,
-     "high": 0.3582
+     "price": 0.3286,
+     "low": 0.2883,
+     "high": 0.3569
     },
     {
      "hour": 19,
-     "price": 0.3333,
-     "low": 0.2733,
-     "high": 0.3633
+     "price": 0.3226,
+     "low": 0.2893,
+     "high": 0.3421
     },
     {
      "hour": 20,
-     "price": 0.3334,
-     "low": 0.2843,
-     "high": 0.3702
+     "price": 0.3239,
+     "low": 0.291,
+     "high": 0.3455
     },
     {
      "hour": 21,
-     "price": 0.3334,
-     "low": 0.2845,
-     "high": 0.3675
+     "price": 0.3147,
+     "low": 0.2824,
+     "high": 0.3347
     },
     {
      "hour": 22,
-     "price": 0.2492,
-     "low": 0.221,
-     "high": 0.2845
+     "price": 0.2151,
+     "low": 0.1984,
+     "high": 0.2563
     },
     {
      "hour": 23,
-     "price": 0.2331,
-     "low": 0.2011,
-     "high": 0.2721
+     "price": 0.2019,
+     "low": 0.1838,
+     "high": 0.2463
     }
    ],
    "summary": {
-    "mean": 0.2351,
-    "min": 0.166,
+    "mean": 0.2378,
+    "min": 0.1701,
     "min_hour": 4,
-    "max": 0.3334,
-    "max_hour": 20,
+    "max": 0.3286,
+    "max_hour": 18,
     "cheapest_hours": [
      2,
      3,
@@ -517,17 +345,183 @@
     ],
     "best_window_start": 3,
     "best_window_end": 6,
-    "best_window_mean": 0.1666
+    "best_window_mean": 0.1727
+   }
+  },
+  {
+   "date": "2026-12-19",
+   "label": "Pasado mañana",
+   "pretty_date": "sábado 19 de diciembre",
+   "is_offday": true,
+   "source": "forecast",
+   "horizon_days": 2,
+   "hours": [
+    {
+     "hour": 0,
+     "price": 0.2114,
+     "low": 0.1744,
+     "high": 0.2375
+    },
+    {
+     "hour": 1,
+     "price": 0.1919,
+     "low": 0.1542,
+     "high": 0.22
+    },
+    {
+     "hour": 2,
+     "price": 0.1731,
+     "low": 0.1393,
+     "high": 0.2121
+    },
+    {
+     "hour": 3,
+     "price": 0.1696,
+     "low": 0.1367,
+     "high": 0.212
+    },
+    {
+     "hour": 4,
+     "price": 0.1672,
+     "low": 0.1347,
+     "high": 0.212
+    },
+    {
+     "hour": 5,
+     "price": 0.1713,
+     "low": 0.1364,
+     "high": 0.211
+    },
+    {
+     "hour": 6,
+     "price": 0.1816,
+     "low": 0.1495,
+     "high": 0.2152
+    },
+    {
+     "hour": 7,
+     "price": 0.2111,
+     "low": 0.1713,
+     "high": 0.2345
+    },
+    {
+     "hour": 8,
+     "price": 0.2181,
+     "low": 0.1915,
+     "high": 0.2342
+    },
+    {
+     "hour": 9,
+     "price": 0.2091,
+     "low": 0.1827,
+     "high": 0.2277
+    },
+    {
+     "hour": 10,
+     "price": 0.1699,
+     "low": 0.136,
+     "high": 0.2366
+    },
+    {
+     "hour": 11,
+     "price": 0.1648,
+     "low": 0.1255,
+     "high": 0.2222
+    },
+    {
+     "hour": 12,
+     "price": 0.1581,
+     "low": 0.1295,
+     "high": 0.2109
+    },
+    {
+     "hour": 13,
+     "price": 0.1543,
+     "low": 0.1243,
+     "high": 0.2069
+    },
+    {
+     "hour": 14,
+     "price": 0.1538,
+     "low": 0.1131,
+     "high": 0.1889
+    },
+    {
+     "hour": 15,
+     "price": 0.1567,
+     "low": 0.1138,
+     "high": 0.1936
+    },
+    {
+     "hour": 16,
+     "price": 0.1825,
+     "low": 0.1412,
+     "high": 0.2001
+    },
+    {
+     "hour": 17,
+     "price": 0.2121,
+     "low": 0.1788,
+     "high": 0.2276
+    },
+    {
+     "hour": 18,
+     "price": 0.2271,
+     "low": 0.1948,
+     "high": 0.2606
+    },
+    {
+     "hour": 19,
+     "price": 0.2351,
+     "low": 0.2035,
+     "high": 0.2701
+    },
+    {
+     "hour": 20,
+     "price": 0.2421,
+     "low": 0.2056,
+     "high": 0.2728
+    },
+    {
+     "hour": 21,
+     "price": 0.2439,
+     "low": 0.1991,
+     "high": 0.2688
+    },
+    {
+     "hour": 22,
+     "price": 0.198,
+     "low": 0.1736,
+     "high": 0.2528
+    },
+    {
+     "hour": 23,
+     "price": 0.188,
+     "low": 0.1632,
+     "high": 0.2472
+    }
+   ],
+   "summary": {
+    "mean": 0.1913,
+    "min": 0.1538,
+    "min_hour": 14,
+    "max": 0.2439,
+    "max_hour": 21,
+    "cheapest_hours": [
+     4,
+     11,
+     12,
+     13,
+     14,
+     15
+    ],
+    "best_window_start": 13,
+    "best_window_end": 16,
+    "best_window_mean": 0.1549
    }
   }
  ],
  "recent_daily": [
-  {
-   "date": "2026-11-17",
-   "mean": 0.1751,
-   "min": 0.0734,
-   "max": 0.2749
-  },
   {
    "date": "2026-11-18",
    "mean": 0.1655,
@@ -701,44 +695,50 @@
    "mean": 0.242,
    "min": 0.1641,
    "max": 0.342
+  },
+  {
+   "date": "2026-12-17",
+   "mean": 0.2419,
+   "min": 0.1763,
+   "max": 0.3287
   }
  ],
  "backtest": {
   "1": {
    "test_days": 60,
-   "mae_model": 0.0305,
-   "mae_persistence": 0.0437,
-   "mae_weekly": 0.0429,
-   "skill": 0.289,
-   "coverage_80": 0.722
+   "mae_model": 0.0308,
+   "mae_persistence": 0.0434,
+   "mae_weekly": 0.0425,
+   "skill": 0.274,
+   "coverage_80": 0.721
   },
   "2": {
    "test_days": 60,
-   "mae_model": 0.0333,
-   "mae_persistence": 0.0528,
-   "mae_weekly": 0.0429,
-   "skill": 0.224,
-   "coverage_80": 0.777
+   "mae_model": 0.0341,
+   "mae_persistence": 0.0518,
+   "mae_weekly": 0.0425,
+   "skill": 0.196,
+   "coverage_80": 0.769
   },
   "3": {
    "test_days": 60,
-   "mae_model": 0.0372,
-   "mae_persistence": 0.0511,
-   "mae_weekly": 0.0429,
-   "skill": 0.134,
-   "coverage_80": 0.787
+   "mae_model": 0.0354,
+   "mae_persistence": 0.0501,
+   "mae_weekly": 0.0425,
+   "skill": 0.167,
+   "coverage_80": 0.783
   }
  },
  "live": {
   "1": {
-   "days": 54,
-   "mae": 0.0267
+   "days": 55,
+   "mae": 0.0265
   },
   "2": {
-   "days": 53,
-   "mae": 0.0321
+   "days": 54,
+   "mae": 0.0319
   }
  },
- "training_days": 1811,
+ "training_days": 1812,
  "first_day": "2022-01-01"
 }
